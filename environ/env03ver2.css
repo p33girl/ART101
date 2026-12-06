@@ -47,7 +47,7 @@ body {
 }
 
 #fog {
-    opacity: 0.35;
+    opacity: 0.55;
     margin-top: -250px;
 }
 
@@ -60,9 +60,16 @@ body {
 }
 
 #left-candles, #right-candles {
-    width: 160px;      
+    width: 160px;
     height: auto;
     opacity: 0.8;
+    transition: transform 0.25s ease, filter 0.25s ease, opacity 0.25s ease;
+}
+
+.candle-lit {
+    opacity: 1;
+    transform: scale(1.2);
+    filter: brightness(1.35) drop-shadow(0 0 10px rgba(255, 200, 110, 0.85));
 }
 
 .highlighted-text {
